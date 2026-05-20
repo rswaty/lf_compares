@@ -1,0 +1,10 @@
+1579,0,191,176,255,Floodplain Systems
+1585,240,150,20,255,Shrub-Herbaceous Wetland Systems
+1582,207,61,255,255,Swamp Systems
+1576,232,255,196,255,Central Tallgrass Prairie
+2029,232,255,196,255,Central Tallgrass Prairie
+1563,176,163,222,255,Dry-Mesic Oak Forest and Woodland
+2017,176,163,222,255,Dry-Mesic Oak Forest and Woodland
+1566,237,161,102,255,Maple-Basswood Forest
+1570,230,213,138,255,Oak Savanna
+1571,255,235,176,255,North-Central Oak Barrens

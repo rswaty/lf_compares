@@ -1,0 +1,12 @@
+"","VALUE","Freq","LABEL","DESCRIPTION","R","G","B","RED","GREEN","BLUE","ACRES","REL_PERCENT"
+"1",1,197024,"A","Succession Class A",161,99,51,0.631373,0.388235,0.2,43817,1.6
+"2",2,64286,"B","Succession Class B",56,168,0,0.219608,0.658824,0,14297,0.5
+"3",3,682479,"C","Succession Class C",201,222,171,0.788235,0.870588,0.670588,151780,5.4
+"4",4,564422,"D","Succession Class D",255,248,166,1,0.972549,0.65098,125524,4.5
+"5",5,3468,"E","Succession Class E",0,74,77,0,0.290196,0.301961,771,0
+"6",6,878495,"UN","Uncharacteristic Native Vegetation Cover/Structure/Composition",160,0,0,0.627451,0,0,195373,6.9
+"7",7,1895724,"UE","Uncharacteristic Exotic Vegetation",255,0,0,1,0,0,421599,15
+"8",111,409160,"Water","Water",0,0,255,0,0,1,90995,3.2
+"9",120,1397898,"Developed","Developed",132,0,138,0.517647,0,0.541176,310885,11
+"10",132,10761,"Barren or Sparse","Barren or Sparse",191,191,191,0.74902,0.74902,0.74902,2393,0.1
+"11",180,6570541,"Agriculture","Agriculture",223,115,255,0.87451,0.45098,1,1461253,51.8

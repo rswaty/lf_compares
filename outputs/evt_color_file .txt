@@ -1,0 +1,11 @@
+7299,1,1,1,255,Developed-Roads
+7310,85,187,194,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+7314,171,255,138,255,North-Central Interior Maple-Basswood Forest
+7974,250,255,119,255,Eastern Cool Temperate Row Crop
+7975,255,237,119,255,Eastern Cool Temperate Close Grown Crop
+7977,227,212,28,255,Eastern Cool Temperate Pasture and Hayland
+9178,50,137,168,255,North-Central Interior and Appalachian Rich Swamp
+9180,91,195,199,255,North-Central Interior Freshwater Marsh
+9315,255,105,46,255,Northern & Central Native Ruderal Forest
+9683,91,195,199,255,North-Central Interior Wet Meadow
+9817,255,105,46,255,Northern & Central Ruderal Meadow
