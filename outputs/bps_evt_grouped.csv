@@ -1,0 +1,60 @@
+"GROUPVEG","EVT_PHYS","COUNT","ACRES"
+"BPS Conifer","EVT Agricultural",54,12
+"BPS Conifer","EVT Conifer-Hardwood",2,0
+"BPS Conifer","EVT Riparian",8,1
+"BPS Grassland","EVT Agricultural",1030691,229220
+"BPS Grassland","EVT Conifer",1784,396
+"BPS Grassland","EVT Conifer-Hardwood",15922,3541
+"BPS Grassland","EVT Developed",46146,10264
+"BPS Grassland","EVT Developed-High Intensity",9174,2040
+"BPS Grassland","EVT Developed-Low Intensity",31338,6969
+"BPS Grassland","EVT Developed-Medium Intensity",18117,4029
+"BPS Grassland","EVT Developed-Roads",86506,19238
+"BPS Grassland","EVT Exotic Herbaceous",76390,16989
+"BPS Grassland","EVT Exotic Tree-Shrub",739,165
+"BPS Grassland","EVT Grassland",570,127
+"BPS Grassland","EVT Hardwood",21390,4757
+"BPS Grassland","EVT Quarries-Strip Mines-Gravel Pits-Well and Wind Pads",1041,231
+"BPS Grassland","EVT Riparian",31718,7055
+"BPS Hardwood","EVT Agricultural",5401250,1201208
+"BPS Hardwood","EVT Conifer",55965,12447
+"BPS Hardwood","EVT Conifer-Hardwood",283339,63014
+"BPS Hardwood","EVT Developed",375541,83519
+"BPS Hardwood","EVT Developed-High Intensity",58282,12961
+"BPS Hardwood","EVT Developed-Low Intensity",224925,50023
+"BPS Hardwood","EVT Developed-Medium Intensity",114199,25396
+"BPS Hardwood","EVT Developed-Roads",639348,142188
+"BPS Hardwood","EVT Exotic Herbaceous",795014,176807
+"BPS Hardwood","EVT Exotic Tree-Shrub",11398,2535
+"BPS Hardwood","EVT Grassland",14590,3245
+"BPS Hardwood","EVT Hardwood",748104,166372
+"BPS Hardwood","EVT Quarries-Strip Mines-Gravel Pits-Well and Wind Pads",9654,2148
+"BPS Hardwood","EVT Riparian",620657,138032
+"BPS Hardwood-Conifer","EVT Agricultural",1199,266
+"BPS Hardwood-Conifer","EVT Conifer",365,81
+"BPS Hardwood-Conifer","EVT Conifer-Hardwood",214,47
+"BPS Hardwood-Conifer","EVT Developed",387,86
+"BPS Hardwood-Conifer","EVT Developed-High Intensity",7,2
+"BPS Hardwood-Conifer","EVT Developed-Low Intensity",128,29
+"BPS Hardwood-Conifer","EVT Developed-Medium Intensity",64,14
+"BPS Hardwood-Conifer","EVT Developed-Roads",231,51
+"BPS Hardwood-Conifer","EVT Exotic Herbaceous",224,49
+"BPS Hardwood-Conifer","EVT Exotic Tree-Shrub",12,2
+"BPS Hardwood-Conifer","EVT Grassland",6,1
+"BPS Hardwood-Conifer","EVT Hardwood",1738,385
+"BPS Hardwood-Conifer","EVT Riparian",243,54
+"BPS Open Water","EVT Open Water",409160,90995
+"BPS Riparian","EVT Agricultural",137347,30542
+"BPS Riparian","EVT Conifer",4555,1014
+"BPS Riparian","EVT Conifer-Hardwood",14889,3310
+"BPS Riparian","EVT Developed",13679,3039
+"BPS Riparian","EVT Developed-High Intensity",465,103
+"BPS Riparian","EVT Developed-Low Intensity",3424,762
+"BPS Riparian","EVT Developed-Medium Intensity",1208,269
+"BPS Riparian","EVT Developed-Roads",9520,2117
+"BPS Riparian","EVT Exotic Herbaceous",35153,7818
+"BPS Riparian","EVT Exotic Tree-Shrub",1587,353
+"BPS Riparian","EVT Grassland",6659,1481
+"BPS Riparian","EVT Hardwood",128749,28631
+"BPS Riparian","EVT Quarries-Strip Mines-Gravel Pits-Well and Wind Pads",66,14
+"BPS Riparian","EVT Riparian",1179123,262230
